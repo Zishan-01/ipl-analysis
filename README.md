@@ -6,7 +6,7 @@ An end-to-end Data Science and Analytics project analyzing 15+ years of Indian P
 ## 📸 Project Previews
 
 ### 1. Tableau BI Dashboard (Interactive)
-![Tableau Dashboard](images/dashboard.png)
+![Tableau Dashboard](images/Dashboard.png)
 
 ### 2. Streamlit Match Predictor App
 ![Streamlit App](images/streamlit_app.png)
